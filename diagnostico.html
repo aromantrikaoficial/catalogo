@@ -9,40 +9,30 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Oswald:wght@400;500;600;700&display=swap');
 
-    /* ============================================================
-       AROMANTRIKA · Variables de marca (idénticas al index)
-       ============================================================ */
     :root {
-      --verde: #1a382b;          /* verde bosque (marca) */
-      --verde-claro: #2b5443;    /* hover del verde */
-      --verde-agua: #44543e;     /* textos botánicos secundarios */
-      --terracota: #9C624E;      /* acento cálido (alertas, etiquetas) */
-      --crema: #faf9f6;          /* fondo general */
-      --crema-2: #f5f5f4;        /* fondo secciones alternas */
-      --panel: #fdfbf7;          /* fondo de paneles */
-      --tinta: #292524;          /* texto principal */
-      --texto: #57534e;          /* texto secundario */
-      --texto-suave: #78716c;    /* texto terciario */
+      --verde: #1a382b;
+      --verde-claro: #2b5443;
+      --verde-agua: #44543e;
+      --terracota: #9C624E;
+      --crema: #faf9f6;
+      --crema-2: #f5f5f4;
+      --panel: #fdfbf7;
+      --tinta: #292524;
+      --texto: #57534e;
+      --texto-suave: #78716c;
       --borde: #e7e5e4;
       --blanco: #ffffff;
       --radio: 14px;
       --sombra: 0 4px 15px rgba(0, 0, 0, .05);
-      --acento-suave: #e9eee5;   /* tinte verde suave (progreso, selección) */
+      --acento-suave: #e9eee5;
       --alerta-bg: #fdf3ec;
       --alerta-texto: #7A3E1D;
       --fuente-texto: 'Montserrat', system-ui, sans-serif;
       --fuente-titulos: 'Oswald', system-ui, sans-serif;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html { scroll-behavior: smooth; }
-
     body {
       font-family: var(--fuente-texto);
       background: var(--crema);
@@ -53,19 +43,10 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
-
     img { max-width: 100%; }
     button { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--terracota); outline-offset: 2px; border-radius: 2px; }
 
-    :focus-visible {
-      outline: 2px solid var(--terracota);
-      outline-offset: 2px;
-      border-radius: 2px;
-    }
-
-    /* ============================================================
-       BARRA SUPERIOR (idéntica al index)
-       ============================================================ */
     .barra-superior {
       background: var(--verde);
       color: #F1EBDD;
@@ -76,15 +57,11 @@
       letter-spacing: .3px;
     }
 
-    /* ============================================================
-       NAVEGACIÓN
-       ============================================================ */
     .barra-navegacion {
       background: var(--blanco);
       border-bottom: 1px solid var(--borde);
       padding: 10px 4%;
     }
-
     .barra-navegacion__interior {
       max-width: 1200px;
       margin: 0 auto;
@@ -92,9 +69,7 @@
       align-items: center;
       gap: 24px;
     }
-
     .logo img { height: 40px; width: auto; }
-
     .menu-principal {
       display: flex;
       align-items: center;
@@ -102,7 +77,6 @@
       margin-left: auto;
       flex-wrap: wrap;
     }
-
     .menu-principal a {
       font-size: 13px;
       font-weight: 600;
@@ -112,13 +86,9 @@
       text-decoration: none;
       transition: color .2s;
     }
-
     .menu-principal a:hover { color: var(--terracota); }
     .menu-principal .menu-activo { color: var(--terracota); }
 
-    /* ============================================================
-       TARJETA DEL DIAGNÓSTICO
-       ============================================================ */
     .wrapper {
       width: 100%;
       max-width: 560px;
@@ -172,7 +142,6 @@
       max-width: 420px;
     }
 
-    /* ---------- Progreso ---------- */
     .progress-section {
       display: flex;
       flex-direction: column;
@@ -204,7 +173,6 @@
       border-radius: 99px;
     }
 
-    /* ---------- Preguntas ---------- */
     .question-title {
       font-family: var(--fuente-titulos);
       font-size: 1.25rem;
@@ -246,7 +214,6 @@
     }
 
     .option-btn:hover { border-color: var(--verde); }
-
     .option-btn.selected {
       background: var(--acento-suave);
       border-color: var(--verde);
@@ -274,7 +241,6 @@
       transition: border-color .15s ease;
       margin-top: 14px;
     }
-
     .text-input:focus { border-color: var(--verde); }
 
     .error-msg {
@@ -284,9 +250,6 @@
       margin-top: 10px;
     }
 
-    /* ============================================================
-       BOTONES (idénticos al index)
-       ============================================================ */
     .nav-row {
       display: flex;
       gap: 10px;
@@ -328,12 +291,8 @@
       text-underline-offset: 3px;
       padding: 6px;
     }
-
     .btn-fantasma:hover { color: var(--tinta); }
 
-    /* ============================================================
-       RESULTADO
-       ============================================================ */
     .result-box {
       display: flex;
       flex-direction: column;
@@ -412,9 +371,6 @@
       margin-top: 2px;
     }
 
-    /* ============================================================
-       PIE DE PÁGINA (idéntico al index)
-       ============================================================ */
     .pie {
       background: var(--verde);
       color: #fff;
@@ -440,7 +396,6 @@
     }
 
     .pie__redes { display: flex; gap: 14px; justify-content: center; margin-bottom: 18px; }
-
     .pie__redes a { display: inline-flex; transition: transform .2s; }
     .pie__redes a:hover { transform: scale(1.12); }
     .pie__redes img { width: 30px; height: 30px; object-fit: contain; }
@@ -456,9 +411,6 @@
       color: #a8a29e;
     }
 
-    /* ============================================================
-       WHATSAPP FLOTANTE (idéntico al index)
-       ============================================================ */
     .whatsapp-flotante {
       position: fixed;
       bottom: 20px;
@@ -476,13 +428,9 @@
       text-decoration: none;
       transition: transform .2s ease;
     }
-
     .whatsapp-flotante:hover { transform: scale(1.08); }
     .whatsapp-flotante svg { width: 30px; height: 30px; }
 
-    /* ============================================================
-       RESPONSIVE
-       ============================================================ */
     @media (max-width: 680px) {
       .barra-navegacion__interior { flex-wrap: wrap; gap: 10px; }
       .menu-principal { width: 100%; margin-left: 0; justify-content: center; gap: 14px; }
@@ -497,55 +445,49 @@
 </head>
 <body>
 
-  <!-- Barra superior institucional (igual al index) -->
   <p class="barra-superior">
-    <span style="display:block;">🌿 Te acompañamos en el cuidado de tu cabello</span>
+    <span style="display:block;">🌿 Te acompañamos en el cuidado de tu pelo y cuero cabelludo</span>
     <span style="display:block;">Envíos a todo el país · Hecho en Medellín - Colombia <svg viewBox="0 0 21 14" width="15" height="10" style="vertical-align:-1px; margin-left:4px; border-radius:2px;" role="img" aria-label="Bandera de Colombia"><rect width="21" height="7" fill="#FCD116"/><rect y="7" width="21" height="3.5" fill="#003893"/><rect y="10.5" width="21" height="3.5" fill="#CE1126"/></svg></span>
   </p>
 
-  <!-- Navegación -->
   <nav class="barra-navegacion" aria-label="Navegación principal">
     <div class="barra-navegacion__interior">
-      <a class="logo" href="https://aromantrikaoficial.github.io/catalogo/index.html"" aria-label="Aromantrika, ir al inicio">
+      <a class="logo" href="https://aromantrikaoficial.github.io/" aria-label="Aromantrika, ir al inicio">
         <img src="logo.png" alt="Aromantrika" onerror="this.style.display='none'" />
       </a>
       <div class="menu-principal">
-        <a href="https://aromantrikaoficial.github.io/catalogo/index.html"">Inicio</a>
-        <a href="https://aromantrikaoficial.github.io/catalogo/catalogo.html">Catálogo</a>
+        <a href="https://aromantrikaoficial.github.io/">Inicio</a>
+        <a href="https://aromantrikaoficial.github.io/catalogo.html">Catálogo</a>
         <span class="menu-activo" aria-current="page">Diagnóstico gratis</span>
       </div>
     </div>
   </nav>
 
-  <!-- Tarjeta del cuestionario -->
   <main class="wrapper">
     <div class="tarjeta-diagnostico">
       <header class="cabecera-diagnostico">
-        <span class="etiqueta-pill">Diagnóstico capilar gratis</span>
-        <h1>Descubre qué necesita tu cabello</h1>
-        <p>Responde unas preguntas rápidas y al final te damos tu perfil capilar con una rutina natural personalizada por WhatsApp.</p>
+        <span class="etiqueta-pill">Diagnóstico capilar especializado</span>
+        <h1>Descubre qué necesita tu pelo</h1>
+        <p>Evaluamos tu folículo, la hebra y el equilibrio de tu cuero cabelludo para darte una rutina botánica natural por WhatsApp.</p>
       </header>
 
-      <!-- Contenedor dinámico del cuestionario -->
       <div id="app"></div>
     </div>
   </main>
 
-  <!-- Pie de página (igual al index) -->
   <footer class="pie">
     <h2>🌿 Aromantrika Productos Capilares</h2>
-    <p>Fórmulas botánicas artesanales diseñadas para cuidar, nutrir y realzar la belleza natural de tu cabello con el poder de los extractos vegetales.</p>
+    <p>Fórmulas botánicas artesanales diseñadas para cuidar, nutrir y realzar la belleza natural de tu pelo con el poder de los extractos vegetales.</p>
     <div class="pie__redes">
       <a href="https://www.tiktok.com/@aromantrikaoficial?_r=1&_t=ZS-9A7OTDyt7kW" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Aromantrika"><img src="tiktok.png" alt="" width="30" height="30" onerror="this.style.display='none'"></a>
       <a href="https://www.instagram.com/aromantrikaoficial?stkn=dXdib3ZzdDJ0emJr" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Aromantrika"><img src="instagram.png" alt="" width="30" height="30" onerror="this.style.display='none'"></a>
       <a href="https://www.facebook.com/share/19D3mGLg4u/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Aromantrika"><img src="facebook.png" alt="" width="30" height="30" onerror="this.style.display='none'"></a>
-      <a href="https://wa.me/573002869632" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Aromantrika"><img src="whatsApp.png" alt="" width="30" height="30" onerror="this.style.display='none'"></a>
+      <a href="https://wa.me/573002869632" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Aromantrika"><img src="whatsapp.png" alt="" width="30" height="30" onerror="this.style.display='none'"></a>
     </div>
     <p class="pie__nota">Envíos a todo el país · Asesoría personalizada por WhatsApp</p>
     <div class="pie__legal">© 2026 Aromantrika Productos Capilares. Todos los derechos reservados.</div>
   </footer>
 
-  <!-- Botón flotante de WhatsApp (igual al index) -->
   <a href="https://wa.me/573002869632?text=Hola%2C%20estoy%20haciendo%20el%20diagn%C3%B3stico%20capilar%20y%20tengo%20una%20duda"
      target="_blank"
      rel="noopener noreferrer"
@@ -571,7 +513,7 @@
         {
           id: "color",
           type: "single",
-          title: "¿Cuál es el color natural de tu cabello?",
+          title: "¿Cuál es el color natural de tu pelo?",
           options: [
             { value: "claro", label: "Rubio o castaño claro, y quiero mantener mi tono" },
             { value: "otro", label: "Castaño medio u oscuro, negro u otro color" }
@@ -581,14 +523,14 @@
           id: "preocupaciones",
           type: "multi",
           required: true,
-          title: "¿Qué es lo que más te inquieta de tu cabello hoy?",
+          title: "¿Qué es lo que más te inquieta de tu pelo o cuero cabelludo hoy?",
           hint: "Puedes marcar varias opciones.",
           options: [
-            { value: "caida", label: "Siento que se me cae bastante" },
-            { value: "parte", label: "Se me parte con facilidad y no avanza de largo" },
+            { value: "caida", label: "Siento que se me cae bastante (de raíz o folículo)" },
+            { value: "parte", label: "La hebra o fibra se parte con facilidad y no avanza de largo" },
             { value: "caspa", label: "Tengo caspa, descamación o picazón molesta" },
-            { value: "seco", label: "Lo noto seco, opaco y sin vida" },
-            { value: "grasa", label: "Se me engrasa muy rápido en la raíz" }
+            { value: "seco", label: "Lo noto seco, opaco y falto de nutrición" },
+            { value: "grasa", label: "Se me engrasa muy rápido en el cuero cabelludo (seborrea o exceso sebáceo)" }
           ]
         },
         {
@@ -596,50 +538,50 @@
           type: "single",
           title: "¿Cómo sientes tu cuero cabelludo un día después de lavarlo?",
           options: [
-            { value: "grasa", label: "Ya se siente pesado o con brillo graso" },
-            { value: "seco", label: "Se siente tirante, seco o sin flexibilidad" },
+            { value: "grasa", label: "Ya se siente pesado, con brillo graso o seborreico" },
+            { value: "seco", label: "Se siente tirante, seco, deshidratado o sin flexibilidad" },
             { value: "normal", label: "Se mantiene fresco y equilibrado" }
           ]
         },
         {
           id: "caspa",
           type: "single",
-          title: "¿Notas presencia de caspa?",
+          title: "¿Notas presencia de descamación o caspa?",
           options: [
             { value: "no", label: "No tengo caspa" },
             { value: "blanca", label: "Sí, caspa seca (finita y blanca como polvito)" },
-            { value: "amarilla", label: "Sí, caspa con tendencia grasa (escamas más pesadas o pegadas)" }
+            { value: "amarilla", label: "Sí, caspa con tendencia grasa (escamas más pesadas o adheridas al cuero cabelludo)" }
           ]
         },
         {
           id: "irritacion",
           type: "single",
-          title: "¿Sientes que tu cuero cabelludo es muy delicado, se irrita fácil, pica demasiado o te molesta seguido?",
-          hint: "Queremos saber si tienes sensibilidad frecuente.",
+          title: "¿Sientes que tu piel cabelluda es muy delicada, presenta sensibilidad, picor constante o se irrita fácil?",
+          hint: "Evaluamos el nivel de tolerancia e inflamación leve.",
           options: [
             { value: "no", label: "No, todo normal" },
-            { value: "si", label: "Sí, suele molestarme o irritarse con facilidad" }
+            { value: "si", label: "Sí, suele molestarme, picar o irritarse con facilidad" }
           ]
         },
         {
           id: "como_cae",
           type: "single",
-          title: "Cuando notas que se cae cabello, ¿cómo suele verse?",
+          title: "Cuando notas desprendimiento o caída, ¿cómo suele verse el pelo al revisarlo?",
           condition: (ans) => {
             const p = ans.preocupaciones || [];
             return !(p.length === 1 && p[0] === "caspa");
           },
           options: [
-            { value: "punticos", label: "Largo, completo y con un pequeño punto blanco en la punta" },
-            { value: "cortos", label: "Cortitos, trozados o quebrados" },
-            { value: "ambos", label: "Noto de las dos formas" },
-            { value: "nose", label: "No me he fijado en eso" }
+            { value: "punticos", label: "Largo, completo y con un pequeño punto blanco o bulbo en la raíz" },
+            { value: "cortos", label: "Cortitos, trozados o quebrados (daño en la cutícula y tallo)" },
+            { value: "ambos", label: "Noto desprendimiento de ambas formas" },
+            { value: "nose", label: "No me he fijado en ese detalle" }
           ]
         },
         {
           id: "tiempo",
           type: "single",
-          title: "¿Desde hace cuánto tiempo lo notas así?",
+          title: "¿Desde hace cuánto tiempo notas este cambio o alteración en tu ciclo capilar?",
           options: [
             { value: "menos_1m", label: "Menos de 1 mes" },
             { value: "1_3m", label: "Entre 1 y 3 meses" },
@@ -651,13 +593,13 @@
           id: "eventos",
           type: "multi",
           exclusiveValue: "ninguno",
-          title: "En los últimos 6 meses, ¿te ha pasado algo de esto?",
+          title: "En los últimos 6 meses, ¿has tenido algún factor de estrés físico o emocional relevante?",
           hint: "Marca las que apliquen o toca Continuar.",
           options: [
-            { value: "estres", label: "Estrés fuerte, cargas pesadas o un cambio grande" },
-            { value: "parto", label: "Parto o periodo de lactancia" },
-            { value: "enf", label: "Una enfermedad fuerte con fiebre o cirugía" },
-            { value: "dieta", label: "Dieta muy estricta o bajé de peso rápido" },
+            { value: "estres", label: "Estrés fuerte, cargas pesadas o un cambio grande de rutina" },
+            { value: "parto", label: "Parto o periodo de lactancia (alteración hormonal temporal)" },
+            { value: "enf", label: "Una enfermedad fuerte con fiebre alta o cirugía" },
+            { value: "dieta", label: "Dieta muy restrictiva o bajé de peso de forma rápida" },
             { value: "med", label: "Empecé a tomar medicamentos nuevos" },
             { value: "ninguno", label: "Nada de esto" }
           ]
@@ -666,55 +608,55 @@
           id: "quimicos",
           type: "multi",
           exclusiveValue: "ninguno",
-          title: "¿Con qué frecuencia usas calor (plancha/secador) o químicos?",
+          title: "¿Con qué frecuencia expones la fibra capilar a fuentes de calor (plancha/secador) o procesos químicos?",
           hint: "Selecciona las que apliquen o toca Continuar.",
           options: [
             { value: "calor_frecuente", label: "Uso plancha o secador casi todos los días" },
             { value: "calor_ocasional", label: "Uso calor de vez en cuando (pocas veces al mes)" },
-            { value: "tinte", label: "Me aplico tintes o decoloración" },
-            { value: "alisado", label: "Tengo tratamientos de alisado o keratina" },
-            { value: "ninguno", label: "Ninguno / Cabello al natural" }
+            { value: "tinte", label: "Me aplico tintes, decoloraciones o pigmentos" },
+            { value: "alisado", label: "Tengo tratamientos de alisado, keratina o térmicos" },
+            { value: "ninguno", label: "Ninguno / Pelo 100% al natural" }
           ]
         },
         {
           id: "largo",
           type: "single",
-          title: "¿Cómo sientes el largo y las puntas de tu cabello?",
+          title: "¿Cómo notas la textura en medios, largos y puntas?",
           options: [
-            { value: "seco", label: "Se sienten secos, sin brillo y con tendencia a abrirse" },
-            { value: "normal", label: "Se sienten bien, con buena vitalidad" }
+            { value: "seco", label: "Se sienten secos, porosos, sin brillo y con puntas abiertas" },
+            { value: "normal", label: "Se sienten bien, hidratados y con buena vitalidad" }
           ]
         },
         {
           id: "familia",
           type: "single",
-          title: "Por el lado de tu familia (papá, mamá, abuelos), ¿has notado tendencia a perder densidad, entradas pronunciadas o coronilla clara?",
+          title: "Por antecedentes genéticos familiares (papá, mamá, abuelos), ¿has notado pérdida de densidad, entradas o coronilla despejada?",
           options: [
-            { value: "si", label: "Sí, es evidente en varios familiares" },
-            { value: "no", label: "No, en la familia todos conservan buen cabello" },
-            { value: "nose", label: "No tengo presente o no sé" }
+            { value: "si", label: "Sí, hay clara predisposición en la familia" },
+            { value: "no", label: "No, en la familia todos conservan buena densidad" },
+            { value: "nose", label: "No tengo presente o no estoy seguro/a" }
           ]
         },
         {
           id: "senales",
           type: "multi",
           exclusiveValue: "ninguna",
-          title: "¿Notas alguna de estas señales físicas actualmente?",
+          title: "¿Notas alguna de estas señales físicas en tu densidad o bienestar general?",
           hint: "Marca las que apliquen o toca Continuar.",
           options: [
             { value: "raya", label: "La raya del centro o del lado se ve cada vez más ancha" },
             { value: "entradas", label: "Veo las entradas más pronunciadas o la coronilla más clara" },
-            { value: "cola", label: "La cola de caballo se siente con mucho menos volumen" },
+            { value: "cola", label: "La cola de caballo o coleta se siente con mucho menos grosor" },
             { value: "calvas", label: "Tengo alguna zona redonda, lisa y totalmente sin pelo" },
-            { value: "mechones", label: "El cabello se me ha venido a mechones de golpe" },
-            { value: "cuerpo", label: "Siento mucho cansancio, frío constante o tengo uñas muy quebradizas" },
+            { value: "mechones", label: "El pelo se me ha venido a mechones de golpe al peinarlo" },
+            { value: "cuerpo", label: "Siento cansancio constante, frío o tengo uñas muy quebradizas" },
             { value: "ninguna", label: "Ninguna de estas" }
           ]
         },
         {
           id: "lavado",
           type: "single",
-          title: "¿Cada cuánto te lavas el cabello habitualmente?",
+          title: "¿Cada cuánto lavas tu pelo habitualmente?",
           options: [
             { value: "todos", label: "Todos los días" },
             { value: "cada2", label: "Cada 2 días" },
@@ -725,7 +667,7 @@
         {
           id: "productos",
           type: "text",
-          title: "¿Qué productos usas actualmente?",
+          title: "¿Qué productos o tratamientos usas actualmente en tu rutina?",
           hint: "Opcional · Ej: shampoo comercial, aceites, mascarillas...",
           placeholder: "Escribe brevemente..."
         }
@@ -957,7 +899,7 @@
           alertReasons.push("zonas redondas y lisas sin pelo");
         }
         if (senales.includes("mechones")) {
-          alertReasons.push("caída a mechones de golpe");
+          alertReasons.push("desprendimiento masivo a mechones");
         }
 
         const isStrongAlert = alertReasons.length > 0;
@@ -1003,7 +945,7 @@
         };
 
         const nombrePerfil = PERFILES[perfilNum];
-        const textoColor = answers.color === "claro" ? "cabello claro" : "cabello oscuro u otro color";
+        const textoColor = answers.color === "claro" ? "pelo claro" : "pelo oscuro u otro tono";
 
         const addCaida = caida && ![1, 4, 6].includes(perfilNum);
         const addRotura = rotura && ![5, 6].includes(perfilNum);
@@ -1014,24 +956,24 @@
         } else if (addCaida) {
           extraTag = " (también: caída)";
         } else if (addRotura) {
-          extraTag = " (también: rotura)";
+          extraTag = " (también: rotura de fibra)";
         }
 
         const perfilCompleto = `${nombrePerfil} · ${textoColor}${extraTag}`;
 
         const ojoItems = [];
         if (answers.familia === "si") {
-          ojoItems.push("antecedentes familiares");
+          ojoItems.push("antecedentes de densidad familiar");
         }
         const tieneEvento = eventos.length > 0 && !(eventos.length === 1 && eventos[0] === "ninguno");
         if (tieneEvento) {
-          ojoItems.push("evento reciente");
+          ojoItems.push("factor estresante reciente en el ciclo");
         }
         if (answers.lavado === "todos") {
-          ojoItems.push("se lava todos los días");
+          ojoItems.push("frecuencia de lavado diaria");
         }
         if (senales.includes("cuerpo")) {
-          ojoItems.push("cansancio, frío o uñas");
+          ojoItems.push("señales sistémicas de bienestar");
         }
 
         const productosActuales = (answers.productos || "").trim() || "-";
@@ -1053,42 +995,42 @@
 
         if (diag.isStrongAlert) {
           const mapPreoc = {
-            caida: "caída",
-            parte: "se parte",
-            caspa: "caspa o picazón",
-            seco: "seco/sin brillo",
-            grasa: "grasa rápida"
+            caida: "caída de folículo",
+            parte: "fibra quebradiza",
+            caspa: "descamación o picor",
+            seco: "seco/falto de nutrición",
+            grasa: "exceso sebáceo"
           };
           const preocTexto = (answers.preocupaciones || [])
             .map((p) => mapPreoc[p] || p)
             .join(", ") || "-";
 
-          const mapCuero = { grasa: "grasoso", seco: "seco", normal: "normal" };
-          const mapCaspa = { no: "no", blanca: "blanca", amarilla: "amarillenta/grasosa" };
+          const mapCuero = { grasa: "seborreico/graso", seco: "deshidratado", normal: "equilibrado" };
+          const mapCaspa = { no: "no", blanca: "seca y fina", amarilla: "grasosa/adherida" };
 
           const saludo = diag.nombre ? `Hola, soy ${diag.nombre}.` : "Hola.";
           message = [
             saludo,
-            `Señales marcadas: ${diag.alertReasons.join("; ")}.`,
-            `Color: ${diag.textoColor}.`,
-            `Preocupaciones: ${preocTexto}.`,
-            `Cuero cabelludo: ${mapCuero[answers.cuero] || "-"}. Caspa: ${mapCaspa[answers.caspa] || "-"}.`,
-            `Usa ahora: ${diag.productosActuales}`,
+            `Señales de alerta evaluadas: ${diag.alertReasons.join("; ")}.`,
+            `Tono: ${diag.textoColor}.`,
+            `Inquietudes: ${preocTexto}.`,
+            `Cuero cabelludo: ${mapCuero[answers.cuero] || "-"}. Caspa/Descamación: ${mapCaspa[answers.caspa] || "-"}.`,
+            `Usa actualmente: ${diag.productosActuales}`,
             "",
-            "Me gustaría que me orientes con el cuidado mientras tanto."
+            "Me gustaría recibir orientación para el cuidado botánico mientras tanto."
           ].join("\n");
         } else {
           const saludo = diag.nombre ? `Hola, soy ${diag.nombre}.` : "Hola.";
           const lines = [
             saludo,
-            `Mi perfil: ${diag.perfilCompleto}`
+            `Mi perfil capilar: ${diag.perfilCompleto}`
           ];
           if (diag.ojoItems.length > 0) {
-            lines.push(`Ojo: ${diag.ojoItems.join("; ")}`);
+            lines.push(`Variables tricológicas analizadas: ${diag.ojoItems.join("; ")}`);
           }
-          lines.push(`Usa ahora: ${diag.productosActuales}`);
+          lines.push(`Usa actualmente: ${diag.productosActuales}`);
           lines.push("");
-          lines.push("Quisiera mi rutina personalizada.");
+          lines.push("Quisiera mi rutina natural personalizada.");
           message = lines.join("\n");
         }
 
@@ -1114,12 +1056,12 @@
           appEl.innerHTML = `
             <div class="result-box">
               <div class="alert-box">
-                <h2 class="alert-title">Te recomendamos una valoración médica</h2>
+                <h2 class="alert-title">Sugerimos valoración médica especializada</h2>
                 <p class="alert-body">
-                  Por lo que nos cuentas (<strong>${marcadasLista}</strong>), lo más responsable y seguro es que un especialista revise tu cuero cabelludo antes de iniciar cualquier tratamiento.
+                  Debido a que detectamos señales específicas en el cuero cabelludo (<strong>${marcadasLista}</strong>), lo más responsable y seguro es contar con una revisión clínica previa por un especialista.
                 </p>
                 <p class="alert-body">
-                  Esto no significa que no podamos acompañarte: escríbenos por WhatsApp y te orientamos con un cuidado botánico suave mientras tanto, sin reemplazar al médico.
+                  Podemos acompañarte de forma complementaria con un cuidado botánico suave y natural, sin que esto reemplace el diagnóstico médico.
                 </p>
               </div>
 
@@ -1127,7 +1069,7 @@
                 ${svgWhatsApp}
                 Escribir por WhatsApp
               </a>
-              <a href="https://aromantrikaoficial.github.io/catalogo/catalogo.html" class="btn btn-secundario btn-bloque">Ver catálogo</a>
+              <a href="https://aromantrikaoficial.github.io/catalogo.html" class="btn btn-secundario btn-bloque">Ver catálogo</a>
               <button type="button" class="btn-fantasma" id="restartBtn" style="align-self:center;">
                 Volver a empezar
               </button>
@@ -1142,7 +1084,7 @@
           const perfilPrincipal = partesPerfil[0];
           const perfilDetalles = partesPerfil.slice(1).join(" · ");
           const ojoLista = diag.ojoItems.length > 0
-            ? `<p class="note-line"><strong>Tenemos en cuenta:</strong> ${diag.ojoItems.join("; ")}.</p>`
+            ? `<p class="note-line"><strong>Factores clave considerados:</strong> ${diag.ojoItems.join("; ")}.</p>`
             : "";
 
           appEl.innerHTML = `
@@ -1159,19 +1101,19 @@
 
               ${diag.hasCuerpoFlag ? `
                 <p class="note-line">
-                  Nota: Como indicaste fatiga o uñas quebradizas, te sugerimos comentarlo en un chequeo médico de rutina (por ejemplo, perfil de hierro y tiroides).
+                  Nota complementaria: Como mencionaste fatiga o fragilidad ungueal, te sugerimos comentarlo en tu próximo chequeo médico general (perfil nutricional o tiroideo).
                 </p>
               ` : ""}
 
               <p class="result-text">
-                Toca el botón de abajo para enviarnos tu resultado por WhatsApp y te respondemos con tu rutina y kit personalizado.
+                Toca el botón de abajo para enviar este resultado a nuestro WhatsApp y recibir tu kit y rutina botánica personalizada.
               </p>
 
               <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primario btn-bloque">
                 ${svgWhatsApp}
                 Enviar mi resultado por WhatsApp
               </a>
-              <a href="https://aromantrikaoficial.github.io/catalogo/catalogo.html" class="btn btn-secundario btn-bloque">Ver catálogo</a>
+              <a href="https://aromantrikaoficial.github.io/catalogo.html" class="btn btn-secundario btn-bloque">Ver catálogo</a>
               <button type="button" class="btn-fantasma" id="restartBtn" style="align-self:center;">
                 Volver a empezar
               </button>
